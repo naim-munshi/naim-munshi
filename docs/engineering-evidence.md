@@ -41,6 +41,24 @@ PaDiM and PatchCore evaluated on MVTec AD bottle using a documented disjoint val
 
 Local visual and speech search with timestamps. Historical three-video experiment and AI-assisted weak labels are exploratory. Fresh human-reviewed evaluation remains necessary.
 
+## Reviewed source revisions
+
+The default-branch heads below were read back on December 15, 2026. These identify the reviewed source, not the deployed version or a new benchmark.
+
+| Project | Source revision | Last source commit (UTC date) |
+| --- | --- | --- |
+| Aqlyra | [82c9e786](https://github.com/naim-munshi/aqlyra-rag-ai/commit/82c9e786da0b06c417ccaeccaeba6ca87fcdac41) | 2026-12-11 |
+| Metriqen | [6a8e7938](https://github.com/naim-munshi/metriqen-llm-serving-optimization/commit/6a8e7938f28edae8f8f2a00f9b4152e059b084f0) | 2026-10-31 |
+| CortexLite | [14862213](https://github.com/naim-munshi/cortexlite-ai-engine/commit/148622137c85d725213ff472ab6a50899fada3e7) | 2026-10-20 |
+| IhsanVision.AI | [f8f4b882](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection/commit/f8f4b882ceba2bc600c2b1ed5e161e531cb2b2bc) | 2026-10-22 |
+| Video Scene Search | [ecfc8e95](https://github.com/naim-munshi/video-scene-search/commit/ecfc8e9554f1933732905fab5b191d4b9a482c3b) | 2026-10-28 |
+
+## Earlier learning projects
+
+- [CampusOS](https://github.com/naim-munshi/CampusOS): browser-based student productivity dashboard using HTML, CSS and JavaScript. Not an AI operating system.
+- [AI Surveillance System](https://github.com/naim-munshi/ai-surveillance-system): early YOLOv8 project; the README describes detection and video analysis, but implementation and performance have not been verified in this portfolio review.
+- Other public repositories include Python learning work and GitHub Classroom exercises; these are not featured engineering deliverables.
+
 ## Transparency
 
 Projects use AI-assisted development and research workflows. Inspect source, reproducible commands, test artifacts, provenance and limitations in each repository. Historical measurements retain their original dates. No production certification or independent peer review is claimed from a green CI badge.
