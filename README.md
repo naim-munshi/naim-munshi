@@ -1,83 +1,69 @@
-# Md Naim
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Md Naim — AI Systems Developer and Independent Researcher" width="100%">
+</p>
 
-**AI / Machine Learning Engineer · Generative AI · RAG Systems · LLM Infrastructure**
+<p align="center">
+  <a href="https://aqlyra-ai.vercel.app/">Aqlyra · Live application</a> &nbsp; | &nbsp;
+  <a href="https://github.com/naim-research-lab/research-portfolio">Research portfolio</a> &nbsp; | &nbsp;
+  <a href="docs/engineering-evidence.md">Engineering evidence</a>
+</p>
 
-Faculty of Engineering · Information Technology · Tokyo Polytechnic University, Japan
+## About
 
-I build and evaluate AI-enabled software across **Python/FastAPI backends, React/TypeScript applications, retrieval and LLM workflows, multimodal machine learning, and native inference systems**. My portfolio focuses on inspectable implementations, automated tests, reproducible experiments, and honest reporting of engineering trade-offs.
+I am an information engineering student at Tokyo Polytechnic University, Japan (expected graduation: March 2028), building and evaluating AI systems across application development, retrieval, inference infrastructure and machine learning.
 
-**🚀 Live application:** [https://aqlyra-ai.vercel.app](https://aqlyra-ai.vercel.app)
+My focus is **reliable, efficient AI systems**: from practical software and model integration to reproducible experiments, performance trade-offs and failure analysis.
 
-## Featured engineering projects
+## Selected engineering & research
 
-These projects are selected for their technical depth and relevance to AI application, ML systems, and infrastructure engineering.
+| Project | Engineering focus | Evidence / status |
+| :--- | :--- | :--- |
+| **[Aqlyra](https://github.com/naim-munshi/aqlyra-rag-ai)** | Multilingual RAG, document Q&A, citations, full-stack AI | [Live beta](https://aqlyra-ai.vercel.app/) · [Evaluation](https://github.com/naim-munshi/aqlyra-rag-ai/pull/265) |
+| **[Naim Research Lab](https://github.com/naim-research-lab/research-portfolio)** | Budget-aware multilingual retrieval, AI evaluation | [Research hub](https://github.com/naim-research-lab/research-portfolio) · Ongoing, unpublished |
+| **[Metriqen](https://github.com/naim-munshi/metriqen-llm-serving-optimization)** | Go LLM serving gateway, streaming, admission control | [Case study](https://github.com/naim-munshi/metriqen-llm-serving-optimization/blob/main/docs/PORTFOLIO_CASE_STUDY.md) · Local prototype |
+| **[CortexLite](https://github.com/naim-munshi/cortexlite-ai-engine)** | C/C++ inference, vector search, multithreading | [35-run benchmark](https://github.com/naim-munshi/cortexlite-ai-engine/blob/main/docs/results-macos.md) · Educational engine |
+| **[IhsanVision.AI](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection)** | Visual anomaly detection, model serving | [PaDiM / PatchCore evaluation](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection/blob/main/docs/evaluation.md) · Prototype |
+| **[Video Scene Search](https://github.com/naim-munshi/video-scene-search)** | CLIP, Whisper, FAISS, timestamped retrieval | [Engineering brief](https://github.com/naim-munshi/video-scene-search/blob/main/docs/RECRUITER_BRIEF.md) · Local prototype |
 
-### 1. [Aqlyra — Full-Stack AI Knowledge & RAG Application](https://github.com/naim-munshi/aqlyra-rag-ai)
+## Featured research — NRL-001
 
-**Deployed engineering beta · Not enterprise-production certified**
+**Budget-Aware Multilingual Retrieval**
 
-A multilingual AI knowledge application with a separately deployed **Next.js / React / TypeScript frontend** and **Python / FastAPI backend**, Neon PostgreSQL + pgvector, Redis, and an isolated 384-dimensional semantic worker. It includes private document ingestion, hybrid dense and lexical retrieval, Reciprocal Rank Fusion (RRF), evidence-grounded answers, citation validation, streaming chat, personal memory, and web research.
+How can an AI retrieval system balance evidence quality and computational resources across English, Japanese and Bengali?
 
-**Measured engineering evidence (10 November 2026):** 1,035 / 1,035 eligible ready Knowledge chunks had matching current 384D semantic vectors. This is index coverage, not answer accuracy. On 60 synthetic multilingual queries, the deployed-weight encoder's offline dense Hit Rate@1 was **70% English / 35% Japanese / 60% Bengali**. These measurements are not live answer-quality or customer-performance claims; Japanese retrieval remains an improvement area.
+The project investigates multilingual model evaluation, controlled retrieval comparisons, operation accounting and failure analysis. Development experiments and metric audits are documented; confirmatory scientific validation remains outstanding.
 
-**Outstanding acceptance gates:** real authenticated multi-user end-to-end testing, representative answer-quality evaluation, multilingual real-time voice testing, and encrypted off-host database/object recovery. Render Free cold starts and provider quotas also affect availability.
+[Research overview and technical work →](https://github.com/naim-research-lab/research-portfolio)
 
-**Stack:** Python · FastAPI · TypeScript · Next.js · React · PostgreSQL · pgvector · Redis · Docker · ONNX
+The original research repository is intentionally private to protect unpublished work, intellectual property, dataset rights and experimental integrity. The public hub shares a non-confidential research and engineering overview.
 
-**Explore:** [Open Aqlyra](https://aqlyra-ai.vercel.app) · [Repository](https://github.com/naim-munshi/aqlyra-rag-ai) · [Active backend release](https://github.com/naim-munshi/aqlyra-rag-ai/tree/release/core-without-study-abroad-20261027) · [Phase 1 evaluation and acceptance report](https://github.com/naim-munshi/aqlyra-rag-ai/blob/release/core-without-study-abroad-20261027/docs/PORTFOLIO_PHASE1_AUDIT_20261110.md) · [GitHub Actions](https://github.com/naim-munshi/aqlyra-rag-ai/actions)
+## Technical focus
 
-*Deployment note: the Vercel frontend and Render backend use separate release branches. The protected `main` branch is a historical baseline, not the source of both live deployments. The former scripted `/demo` route has been retired; the link above opens the actual application.*
+| Domain | Technologies and methods |
+| :--- | :--- |
+| AI & ML | PyTorch, embeddings, RAG, CLIP, Whisper, anomaly detection |
+| Systems & inference | Go, C11, C++17, concurrency, streaming, vector indexing |
+| Application engineering | Python, FastAPI, TypeScript, React, Next.js |
+| Data & infrastructure | PostgreSQL, pgvector, Redis, Docker, GitHub Actions |
+| Evaluation & reliability | Retrieval metrics, controlled benchmarks, automated tests, failure analysis |
 
-### 2. [Metriqen — LLM Serving & Performance Engineering](https://github.com/naim-munshi/metriqen-llm-serving-optimization)
+## Engineering evidence
 
-**Source-available local research prototype · Portfolio v1.0 not released**
+- **Aqlyra:** documented synthetic retrieval comparisons and December 11 main-branch CI; application remains an engineering beta.
+- **CortexLite:** 1.69× four-thread wall throughput on a small synthetic macOS workload, with increased per-operation latency (October 20).
+- **Metriqen:** documented workload-dependent serving trade-offs; no proven causal speedup.
+- **IhsanVision.AI:** reported MVTec AD bottle-category model evaluations; not generalized to production or other categories.
 
-A local LLM serving system that explores the boundary between an inference gateway, model runtime, and operator control plane. It combines a **Go OpenAI-compatible streaming gateway**, local Ollama inference, bounded request admission and cancellation, an optional **FastAPI control plane**, and reproducible performance experiments. The engineering reports document both positive and negative results rather than presenting uncontrolled measurements as production speedups.
+[Full evidence, dates, scope and limitations →](docs/engineering-evidence.md)
 
-**Stack:** Go · Python · FastAPI · Ollama · PostgreSQL · Redis · Docker · GitHub Actions
+## 日本語 / Japanese introduction
 
-**Review:** [Engineering case study](https://github.com/naim-munshi/metriqen-llm-serving-optimization/blob/main/docs/PORTFOLIO_CASE_STUDY.md) · [CI](https://github.com/naim-munshi/metriqen-llm-serving-optimization/actions)
+東京工芸大学工学部工学科情報コースに在籍し、2028年3月卒業予定です。生成AI、多言語情報検索、LLMの推論基盤、画像認識などの個人開発・研究に取り組んでいます。実装だけでなく、性能評価、再現性、障害分析、セキュリティにも関心があります。
 
-### 3. [IhsanVision.AI — Industrial Visual Anomaly Detection](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection)
+現在は、英語・日本語・ベンガル語を対象とした多言語情報検索の研究を進めています。未発表の研究内容を保護するため、研究本体は非公開とし、公開ポートフォリオで研究概要と技術的な取り組みを紹介しています。
 
-**Applied ML engineering prototype · Not a production-certified inspection system**
+[研究ポートフォリオ](https://github.com/naim-research-lab/research-portfolio) · [開発プロジェクト](https://github.com/naim-munshi?tab=repositories)
 
-An industrial anomaly-detection application built with **PyTorch and Anomalib**, comparing PaDiM and PatchCore for normal-only visual inspection. The project includes a FastAPI inference interface, checkpoint-backed local predictions, anomaly heatmaps, model evaluation, and serving measurements. Measured model results currently cover the **MVTec AD bottle category** under a documented split protocol; they should not be generalized to other product categories or factory conditions.
+---
 
-**Stack:** Python · PyTorch · Anomalib · PaDiM · PatchCore · FastAPI · SQLite · Docker · GitHub Actions
-
-**Review:** [Measured results and evaluation protocol](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection/blob/main/docs/evaluation.md) · [Model card](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection/blob/main/docs/model-card.md) · [CI](https://github.com/naim-munshi/ihsanvision-ai-industrial-anomaly-detection/actions)
-
-### 4. [Video Scene Search — Multimodal Video Retrieval](https://github.com/naim-munshi/video-scene-search)
-
-**Local single-user prototype · v0.1 engineering checks passed**
-
-A multimodal search prototype for finding relevant moments in video using natural-language queries. It combines **CLIP visual embeddings**, **Whisper speech transcription**, MiniLM text embeddings, FAISS indexes, intent-weighted Reciprocal Rank Fusion, and timestamped playback. The repository also contains a frozen-query and human-review evaluation workflow.
-
-The initial three-video evaluation uses AI-assisted weak relevance labels. Its exploratory retrieval measurements are **not independently human-validated accuracy results**. The project is local-only and does not claim a hosted multi-user service.
-
-**Stack:** Python · CLIP · Whisper · MiniLM · FAISS · Streamlit · FFmpeg
-
-**Review:** [Engineering brief](https://github.com/naim-munshi/video-scene-search/blob/main/docs/RECRUITER_BRIEF.md) · [Human evaluation protocol](https://github.com/naim-munshi/video-scene-search/blob/main/docs/HUMAN_EVALUATION.md) · [CI](https://github.com/naim-munshi/video-scene-search/actions)
-
-### 5. [CortexLite — C/C++ Neural Inference & Vector Search](https://github.com/naim-munshi/cortexlite-ai-engine)
-
-**Educational CPU AI systems and DSA project**
-
-A compact end-to-end inference/search engine: train a small model with PyTorch, export its weights, run inference in **C11**, and perform exact or approximate vector retrieval in **C++17**. It implements custom hash maps, top-K heaps, a neighbor graph, SIMD paths, multithreaded execution, and weight-only INT8 quantization.
-
-**Measured macOS ARM64 toy workload:** 35 observations across five runs per configuration measured **1.69×** four-thread vs one-thread wall throughput, **37.3%** lower stored model-parameter bytes with weight-only INT8, and **95.2% Recall@10** at ef=64 on 1,000 seeded synthetic 32-dimensional vectors. These are small educational benchmarks—not large-model inference, production serving, or general semantic-search results.
-
-**Stack:** C11 · C++17 · Python · PyTorch · CMake / Apple Clang · GitHub Actions
-
-**Review:** [macOS benchmark and limitations](https://github.com/naim-munshi/cortexlite-ai-engine/blob/main/docs/results-macos.md) · [Technical reviewer brief](https://github.com/naim-munshi/cortexlite-ai-engine/blob/main/docs/portfolio-brief.md) · [Native build instructions](https://github.com/naim-munshi/cortexlite-ai-engine#run-it-yourself)
-
-## Core engineering interests
-
-Generative AI and LLM applications · Retrieval quality and grounded answers · Multimodal search · REST APIs and microservices · Model evaluation · Observability and performance · Computer vision · Data structures and algorithms
-
-## Project status
-
-Aqlyra is a deployed public engineering beta, not enterprise-production certified. Metriqen is a local research prototype and its v1.0 portfolio release is not complete. IhsanVision.AI remains an ML engineering prototype with a limited, documented evaluation scope. Video Scene Search is a local multimodal prototype with independent human-label validation still outstanding. CortexLite is complete within its deliberately small educational scope.
-
-Each repository documents what has been implemented, what has actually been tested, and what remains unverified. [Browse all public repositories](https://github.com/naim-munshi?tab=repositories).
+<sub>AI-assisted development and research workflows are used. Project-specific evidence and limitations are documented transparently. Portfolio documentation reviewed 15 December 2026; historical measurements retain their original dates.</sub>
