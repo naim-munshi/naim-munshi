@@ -1,14 +1,13 @@
 # Md Naim
 
-**AI Systems Engineer & Independent Researcher**  
-RAG · LLM Serving · Multilingual Retrieval  
+**AI / ML Engineer — RAG · LLM Serving · Multilingual Retrieval**  
 Tokyo Polytechnic University · Tokyo, Japan · Class of 2028
 
-I build and evaluate AI systems with a focus on reliability, computational efficiency and practical applications.  
-My work spans generative AI, inference infrastructure and multilingual retrieval research.
+I build intelligent, efficient, and reliable AI systems through software engineering and experimental research.  
+My focus is on generative AI, LLM infrastructure, and multilingual information retrieval.
 
-東京工芸大学工学部工学科情報コースに在籍し、2028年3月卒業予定です。生成AI・LLM推論基盤・多言語情報検索の開発と研究に取り組んでいます。  
-信頼性と計算効率を重視したAIシステムの設計・実装・評価に関心があります。
+生成AI・LLM推論基盤・多言語情報検索の開発と研究に取り組んでいます。  
+信頼性と計算効率を重視したAIシステムの設計・実装・評価を行っています。
 
 [Live application](https://aqlyra-ai.vercel.app/) · [Research portfolio](https://github.com/naim-research-lab/research-portfolio) · [Engineering evidence](docs/engineering-evidence.md)
 
